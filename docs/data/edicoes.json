@@ -1814,5 +1814,29 @@
   "data_texto": "data não identificada",
   "qtd_secao": 1,
   "qtd_mencoes": 2
+ },
+ {
+  "id": 52095,
+  "numero": "52095",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 1,
+  "qtd_mencoes": 2
+ },
+ {
+  "id": 52096,
+  "numero": "52096",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 0,
+  "qtd_mencoes": 0
+ },
+ {
+  "id": 52097,
+  "numero": "52097",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 0,
+  "qtd_mencoes": 5
  }
 ]
