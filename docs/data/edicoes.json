@@ -1942,5 +1942,29 @@
   "data_texto": "data não identificada",
   "qtd_secao": 2,
   "qtd_mencoes": 1
+ },
+ {
+  "id": 52122,
+  "numero": "52122",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 2,
+  "qtd_mencoes": 1
+ },
+ {
+  "id": 52123,
+  "numero": "52123",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 0,
+  "qtd_mencoes": 0
+ },
+ {
+  "id": 52124,
+  "numero": "52124",
+  "data": null,
+  "data_texto": "data não identificada",
+  "qtd_secao": 0,
+  "qtd_mencoes": 4
  }
 ]
